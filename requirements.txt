@@ -1,0 +1,17 @@
+# Judging with local open-weight models
+vllm>=0.6
+transformers>=4.44
+torch>=2.4
+
+# Judging through the hosted API (OpenAI-compatible endpoint)
+openai>=1.40
+
+# Language identification (lid.py, gen_side.py). The GlotLID model is downloaded from
+# the Hugging Face hub on first use; it is not bundled here.
+fasttext>=0.9.2
+huggingface_hub>=0.23
+
+# Analysis. Everything else in this repository uses the standard library only.
+numpy>=1.26
+scipy>=1.11
+datasets        # KUDGE and MM-Eval, for src/native/ only
