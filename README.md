@@ -1,8 +1,6 @@
 # Multilingual LLM Judges Reward Agreement with the Prompt's Language
 
-Code for the paper. It builds content-matched response pairs, runs the judging protocols,
-and computes the reported numbers. No judgment records, tables or figures are included.
-The scripts regenerate them.
+Code for the paper [Multilingual LLM Judges Reward Agreement with the Prompt's Language](https://arxiv.org/abs/2612.39126) (arXiv:2612.39126).
 
 ## Contents
 
@@ -72,9 +70,13 @@ their use in this study but not to public distribution.
 
 ```bibtex
 @misc{byun2026multilingual,
-  title  = {Multilingual {LLM} Judges Reward Agreement with the Prompt's Language},
-  author = {Byun, Hyunjung and Kim, Minkyoung and Choi, Yoonhyuk and Jang, Beakcheol},
-  year   = {2026}
+  title         = {Multilingual {LLM} Judges Reward Agreement with the Prompt's Language},
+  author        = {Byun, Hyunjung and Kim, Minkyoung and Choi, Yoonhyuk and Jang, Beakcheol},
+  year          = {2026},
+  eprint        = {2612.39126},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.39126}
 }
 ```
 
